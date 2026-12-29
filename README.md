@@ -1,14 +1,14 @@
 <img src="banner.png" alt="Derek Overly, blue collar blue team" width="100%">
 
-Hi, I'm Derek. I've spent more than 10 years in IT, from my own computer shop to help desk to enterprise support, and I'm moving into security operations.
+Hi, I'm Derek. I've spent more than 10 years in IT, from running my own break/fix computer shop to help desk at an MSP to enterprise support, and I'm moving into security operations.
 
-**Looking for:** tier 1 SOC and junior security roles.
+**Looking for:** tier 1/2 SOC and IAM roles.
 
 ### What I work with
 
 - **Identity and Windows:** Active Directory, Entra ID, Group Policy, PowerShell
 - **Monitoring:** Wazuh and Microsoft Defender, with training on Splunk and Microsoft Sentinel
-- **In my home lab:** Proxmox, Docker, Kasm, Suricata, Zeek, Ubuntu Server, Kali and Windows 11
+- **In my home lab:** Proxmox, Docker, Kasm, Suricata, Zeek, OpenEDR, Ubuntu Server, Kali and Windows 11, Omarchy Linux 
 
 ### Start here
 
@@ -18,4 +18,4 @@ Hi, I'm Derek. I've spent more than 10 years in IT, from my own computer shop to
 
 ### Right now
 
-I'm studying for CompTIA Security+ and writing about security and IT at [dereksdashboard.com](https://dereksdashboard.com).
+I'm studying for CompTIA Security+ then Cysa+ and writing about security, AI and IT at [dereksdashboard.com](https://dereksdashboard.com).
